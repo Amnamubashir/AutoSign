@@ -1,0 +1,51 @@
+words,glosses,spoken_language,signed_language,path,start,end,priority
+162 airplane,162-AIRPLANE,en,psl,162-AIRPLANE.pose,0,0,1
+163 arrival,163-ARRIVAL,en,psl,163-ARRIVAL.pose,0,0,1
+172 crash,172-CRASH,en,psl,172-CRASH.pose,0,0,1
+174 customs,174-CUSTOMS,en,psl,174-CUSTOMS.pose,0,0,1
+175 departure,175-DEPARTURE,en,psl,175-DEPARTURE.pose,0,0,1
+183 immigration,183-IMMIGRATION,en,psl,183-IMMIGRATION.pose,0,0,1
+185 landing,185-LANDING,en,psl,185-LANDING.pose,0,0,1
+186 luggage,186-LUGGAGE,en,psl,186-LUGGAGE.pose,0,0,1
+191 passenger,191-PASSENGER,en,psl,191-PASSENGER.pose,0,0,1
+192 passport,192-PASSPORT,en,psl,192-PASSPORT.pose,0,0,1
+193 pilot,193-PILOT,en,psl,193-PILOT.pose,0,0,1
+194 porter,194-PORTER,en,psl,194-PORTER.pose,0,0,1
+195 runway,195-RUNWAY,en,psl,195-RUNWAY.pose,0,0,1
+198 suitcase,198-SUITCASE,en,psl,198-SUITCASE.pose,0,0,1
+199 takeoff,199-TAKEOFF,en,psl,199-TAKEOFF.pose,0,0,1
+200 terminal,200-TERMINAL,en,psl,200-TERMINAL.pose,0,0,1
+201 ticket,201-TICKET,en,psl,201-TICKET.pose,0,0,1
+203 turbulence,203-TURBULENCE,en,psl,203-TURBULENCE.pose,0,0,1
+204 visa,204-VISA,en,psl,204-VISA.pose,0,0,1
+206 walkalator,206-WALKALATOR,en,psl,206-WALKALATOR.pose,0,0,1
+7654 porter 1,7654-PORTER-1,en,psl,7654-PORTER-1.pose,0,0,1
+161 air crash,161-AIR-CRASH,en,psl,sentences\161-AIR-CRASH.pose,0,0,1
+164 baggage claim,164-BAGGAGE-CLAIM,en,psl,sentences\164-BAGGAGE-CLAIM.pose,0,0,1
+166 boarding card,166-BOARDING-CARD,en,psl,sentences\166-BOARDING-CARD.pose,0,0,1
+167 body search,167-BODY-SEARCH,en,psl,sentences\167-BODY-SEARCH.pose,0,0,1
+168 business class,168-BUSINESS-CLASS,en,psl,sentences\168-BUSINESS-CLASS.pose,0,0,1
+169 check in,169-CHECK-IN,en,psl,sentences\169-CHECK-IN.pose,0,0,1
+170 control tower,170-CONTROL-TOWER,en,psl,sentences\170-CONTROL-TOWER.pose,0,0,1
+171 conveyor belt,171-CONVEYOR-BELT,en,psl,sentences\171-CONVEYOR-BELT.pose,0,0,1
+173 crash landing,173-CRASH-LANDING,en,psl,sentences\173-CRASH-LANDING.pose,0,0,1
+176 departure lounge,176-DEPARTURE-LOUNGE,en,psl,sentences\176-DEPARTURE-LOUNGE.pose,0,0,1
+177 domestic travel,177-DOMESTIC-TRAVEL,en,psl,sentences\177-DOMESTIC-TRAVEL.pose,0,0,1
+178 economy class,178-ECONOMY-CLASS,en,psl,sentences\178-ECONOMY-CLASS.pose,0,0,1
+179 emergency landing,179-EMERGENCY-LANDING,en,psl,sentences\179-EMERGENCY-LANDING.pose,0,0,1
+180 flight attendant,180-FLIGHT-ATTENDANT,en,psl,sentences\180-FLIGHT-ATTENDANT.pose,0,0,1
+181 flight delayed,181-FLIGHT-DELAYED,en,psl,sentences\181-FLIGHT-DELAYED.pose,0,0,1
+182 flight on time,182-FLIGHT-ON-TIME,en,psl,sentences\182-FLIGHT-ON-TIME.pose,0,0,1
+184 international travel,184-INTERNATIONAL-TRAVEL,en,psl,sentences\184-INTERNATIONAL-TRAVEL.pose,0,0,1
+187 luggage tags,187-LUGGAGE-TAGS,en,psl,sentences\187-LUGGAGE-TAGS.pose,0,0,1
+188 luggage trolley,188-LUGGAGE-TROLLEY,en,psl,sentences\188-LUGGAGE-TROLLEY.pose,0,0,1
+189 metal detector,189-METAL-DETECTOR,en,psl,sentences\189-METAL-DETECTOR.pose,0,0,1
+190 no smoking,190-NO-SMOKING,en,psl,sentences\190-NO-SMOKING.pose,0,0,1
+196 seat belt,196-SEAT-BELT,en,psl,sentences\196-SEAT-BELT.pose,0,0,1
+197 security check,197-SECURITY-CHECK,en,psl,sentences\197-SECURITY-CHECK.pose,0,0,1
+202 traffic controller,202-TRAFFIC-CONTROLLER,en,psl,sentences\202-TRAFFIC-CONTROLLER.pose,0,0,1
+205 waiting area,205-WAITING-AREA,en,psl,sentences\205-WAITING-AREA.pose,0,0,1
+7238 baggage scanner,7238-BAGGAGE-SCANNER,en,psl,sentences\7238-BAGGAGE-SCANNER.pose,0,0,1
+7476 handheld detector,7476-HANDHELD-DETECTOR,en,psl,sentences\7476-HANDHELD-DETECTOR.pose,0,0,1
+7549 luggage tag,7549-LUGGAGE-TAG,en,psl,sentences\7549-LUGGAGE-TAG.pose,0,0,1
+7756 take off,7756-TAKE-OFF,en,psl,sentences\7756-TAKE-OFF.pose,0,0,1
